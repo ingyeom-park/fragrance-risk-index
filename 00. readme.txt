@@ -1,0 +1,3 @@
+Fragrantica 데이터를 기반으로 향수의 블라인드 구매 실패 가능성을 0~100점으로 수치화한 위험 지수 모델입니다. 불호율, 지속력 리스크, 부정 리뷰 신호를 종합한 보편 지수를 메인으로 하며, 한국인의 유전적 후각 특성과 기후·사회문화적 맥락을 반영한 K-risk 보정 레이어를 추가로 제공합니다.
+
+A risk scoring model that quantifies the likelihood of blind-buy failure for perfumes, scored from 0 to 100, based on Fragrantica data. The base index combines dislike rate, longevity risk, and negative review signals. An optional K-risk layer adjusts scores for Korean consumers based on genetic, climatic, and sociocultural factors.
